@@ -1,2 +1,2 @@
 # geo-pipeline-lab
-i am starting my learning path of gis 
+I am starting my learning path in GIS. 
